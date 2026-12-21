@@ -15,7 +15,7 @@ import {
 } from "@/lib/i18n";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = "https://fadmahsayncars.com";
+  const base = "https://www.fadmahsayncars.com";
   const now = new Date();
 
   const pathSets = [

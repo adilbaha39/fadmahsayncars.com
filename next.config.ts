@@ -13,8 +13,8 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      // Canonical host: www -> apex
-      { source: "/:path*", has: [{ type: "host", value: "www.fadmahsayncars.com" }], destination: "https://fadmahsayncars.com/:path*", permanent: true },
+      // Canonical host: apex -> www
+      { source: "/:path*", has: [{ type: "host", value: "fadmahsayncars.com" }], destination: "https://www.fadmahsayncars.com/:path*", permanent: true },
       // Cities
       { source: "/en/location-voiture-marrakech", destination: "/en/car-rental-marrakech", permanent: true },
       { source: "/es/location-voiture-marrakech", destination: "/es/alquiler-coche-marrakech", permanent: true },

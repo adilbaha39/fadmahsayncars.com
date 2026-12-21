@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import Breadcrumb from "@/components/Breadcrumb";
 import { pageMetadata } from "@/lib/seo";
 
-const PAGE_URL = "https://fadmahsayncars.com/en/blog/marrakech-merzouga";
+const PAGE_URL = "https://www.fadmahsayncars.com/en/blog/marrakech-merzouga";
 const TITLE = "Car rental Marrakech–Merzouga: one-way guide";
 const DESCRIPTION =
  "Planning a one-way car rental from Marrakech to Merzouga? Route, vehicle choice, conditions and booking tips with Fadma Hsayn Cars.";
@@ -47,14 +47,14 @@ export default function Page() {
  "@type": "BlogPosting",
  headline: TITLE,
  description: DESCRIPTION,
- image: "https://fadmahsayncars.com/images/location-voiture-aeroport-maroc.webp",
+ image: "https://www.fadmahsayncars.com/images/location-voiture-aeroport-maroc.webp",
  author: { "@type": "Organization", name: "Fadma Hsayn Cars" },
  publisher: {
  "@type": "Organization",
  name: "Fadma Hsayn Cars",
  logo: {
  "@type": "ImageObject",
- url: "https://fadmahsayncars.com/images/logo-fadma-hsayn-cars.webp",
+ url: "https://www.fadmahsayncars.com/images/logo-fadma-hsayn-cars.webp",
  },
  },
  mainEntityOfPage: PAGE_URL,
@@ -80,8 +80,8 @@ export default function Page() {
  <div className="max-w-4xl mx-auto">
  <Breadcrumb
  items={[
- { name: "Home", url: "https://fadmahsayncars.com/en" },
- { name: "Blog", url: "https://fadmahsayncars.com/en/blog" },
+ { name: "Home", url: "https://www.fadmahsayncars.com/en" },
+ { name: "Blog", url: "https://www.fadmahsayncars.com/en/blog" },
  { name: "Marrakech → Merzouga", url: PAGE_URL },
  ]}
  />

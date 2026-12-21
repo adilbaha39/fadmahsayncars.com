@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import Breadcrumb from "@/components/Breadcrumb";
 import { pageMetadata } from "@/lib/seo";
 
-const PAGE_URL = "https://fadmahsayncars.com/es/blog/marrakech-merzouga";
+const PAGE_URL = "https://www.fadmahsayncars.com/es/blog/marrakech-merzouga";
 const TITLE = "Alquiler de coche Marrakech–Merzouga: guía solo ida";
 const DESCRIPTION =
  "¿Planifica un alquiler solo ida de Marrakech a Merzouga? Ruta, vehículo, condiciones y consejos de reserva con Fadma Hsayn Cars.";
@@ -32,9 +32,9 @@ export default function Page() {
  "@type": "BlogPosting",
  headline: TITLE,
  description: DESCRIPTION,
- image: "https://fadmahsayncars.com/images/location-voiture-aeroport-maroc.webp",
+ image: "https://www.fadmahsayncars.com/images/location-voiture-aeroport-maroc.webp",
  author: { "@type": "Organization", name: "Fadma Hsayn Cars" },
- publisher: { "@type": "Organization", name: "Fadma Hsayn Cars", logo: { "@type": "ImageObject", url: "https://fadmahsayncars.com/images/logo-fadma-hsayn-cars.webp" } },
+ publisher: { "@type": "Organization", name: "Fadma Hsayn Cars", logo: { "@type": "ImageObject", url: "https://www.fadmahsayncars.com/images/logo-fadma-hsayn-cars.webp" } },
  mainEntityOfPage: PAGE_URL,
  inLanguage: "es",
  };
@@ -53,8 +53,8 @@ export default function Page() {
  <section className="bg-gradient-to-r from-[var(--blue)] to-[#0d1a3a] text-white py-16 px-4 md:px-10">
  <div className="max-w-4xl mx-auto">
  <Breadcrumb items={[
- { name: "Inicio", url: "https://fadmahsayncars.com/es" },
- { name: "Blog", url: "https://fadmahsayncars.com/es/blog" },
+ { name: "Inicio", url: "https://www.fadmahsayncars.com/es" },
+ { name: "Blog", url: "https://www.fadmahsayncars.com/es/blog" },
  { name: "Marrakech → Merzouga", url: PAGE_URL },
  ]} />
  <h1 className="text-3xl md:text-4xl font-extrabold mb-4">{TITLE}</h1>

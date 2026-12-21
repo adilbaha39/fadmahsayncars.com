@@ -4,7 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Breadcrumb from "@/components/Breadcrumb";
 
-const PAGE_URL = "https://fadmahsayncars.com/blog/marrakech-merzouga";
+const PAGE_URL = "https://www.fadmahsayncars.com/blog/marrakech-merzouga";
 const TITLE = "Location voiture Marrakech-Merzouga: aller simple";
 const DESCRIPTION =
  "Vous préparez une location voiture Marrakech Merzouga en aller simple ? Découvrez l'itinéraire, les étapes et le véhicule adapté, puis réservez facilement.";
@@ -68,14 +68,14 @@ const jsonLd = {
  "@id": `${PAGE_URL}#article`,
  headline: TITLE,
  description: DESCRIPTION,
- image: "https://fadmahsayncars.com/images/location-voiture-aeroport-maroc.webp",
+ image: "https://www.fadmahsayncars.com/images/location-voiture-aeroport-maroc.webp",
  author: { "@type": "Organization", name: "Fadma Hsayn Cars" },
  publisher: {
  "@type": "Organization",
  name: "Fadma Hsayn Cars",
  logo: {
  "@type": "ImageObject",
- url: "https://fadmahsayncars.com/images/logo-fadma-hsayn-cars.webp",
+ url: "https://www.fadmahsayncars.com/images/logo-fadma-hsayn-cars.webp",
  },
  },
  datePublished: "2026-10-08",
@@ -89,9 +89,9 @@ const jsonLd = {
  {
  "@type": "Organization",
  name: "Fadma Hsayn Cars",
- url: "https://fadmahsayncars.com",
+ url: "https://www.fadmahsayncars.com",
  telephone: "+212768254033",
- logo: "https://fadmahsayncars.com/images/logo-fadma-hsayn-cars.webp",
+ logo: "https://www.fadmahsayncars.com/images/logo-fadma-hsayn-cars.webp",
  sameAs: ["https://maps.app.goo.gl/2LELrDsP27MXXt3K9"],
  },
  {
@@ -101,13 +101,13 @@ const jsonLd = {
  "@type": "ListItem",
  position: 1,
  name: "Accueil",
- item: "https://fadmahsayncars.com/",
+ item: "https://www.fadmahsayncars.com/",
  },
  {
  "@type": "ListItem",
  position: 2,
  name: "Blog",
- item: "https://fadmahsayncars.com/blog",
+ item: "https://www.fadmahsayncars.com/blog",
  },
  {
  "@type": "ListItem",
@@ -141,8 +141,8 @@ export default function BlogMarrakechMerzouga() {
  <div className="max-w-4xl mx-auto">
  <Breadcrumb
  items={[
- { name: "Accueil", url: "https://fadmahsayncars.com/" },
- { name: "Blog", url: "https://fadmahsayncars.com/blog" },
+ { name: "Accueil", url: "https://www.fadmahsayncars.com/" },
+ { name: "Blog", url: "https://www.fadmahsayncars.com/blog" },
  {
  name: "Marrakech → Merzouga",
  url: PAGE_URL,

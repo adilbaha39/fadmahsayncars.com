@@ -23,7 +23,7 @@ export default function Breadcrumb({ items }: { items: Crumb[] }) {
  <span key={item.url}>
  {i > 0 && " → "}
  {i < items.length - 1 ? (
- <a href={item.url.replace("https://fadmahsayncars.com", "") || "/"} className="hover:text-white">
+ <a href={item.url.replace("https://www.fadmahsayncars.com", "") || "/"} className="hover:text-white">
  {item.name}
  </a>
  ): (

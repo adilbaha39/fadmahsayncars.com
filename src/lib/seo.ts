@@ -8,7 +8,7 @@ import {
   type Locale,
 } from "./i18n";
 
-const BASE = "https://fadmahsayncars.com";
+const BASE = "https://www.fadmahsayncars.com";
 
 export function buildAlternates(path: string): Metadata["alternates"] {
   const languages: Record<string, string> = {};

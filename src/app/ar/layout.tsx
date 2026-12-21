@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
- metadataBase: new URL("https://fadmahsayncars.com"),
+ metadataBase: new URL("https://www.fadmahsayncars.com"),
 };
 
 export default function LocaleLayout({ children }: { children: React.ReactNode }) {

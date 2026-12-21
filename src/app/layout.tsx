@@ -12,14 +12,14 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
- metadataBase: new URL("https://fadmahsayncars.com"),
+ metadataBase: new URL("https://www.fadmahsayncars.com"),
  icons: {
  icon: "/icon.png",
  apple: "/apple-icon.png",
  },
  title: {
  default: "Location Voiture Maroc | Marrakech, Merzouga & Errachidia",
- template: "%s | Fadma Hsayn Cars",
+ template: "%s",
  },
  description:
  "Louez une voiture à Marrakech, Merzouga ou Errachidia. Aéroport, assurance, kilométrage illimité. Réservation rapide via WhatsApp.",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
  openGraph: {
  type: "website",
  locale: "fr_MA",
- url: "https://fadmahsayncars.com",
+ url: "https://www.fadmahsayncars.com",
  siteName: "Fadma Hsayn Cars",
  title: "Fadma Hsayn Cars - Location de voitures au Maroc",
  description:
@@ -69,7 +69,7 @@ export const metadata: Metadata = {
  },
  },
  alternates: {
- canonical: "https://fadmahsayncars.com",
+ canonical: "https://www.fadmahsayncars.com",
  },
 };
 
@@ -93,16 +93,16 @@ export default function RootLayout({
  "@graph": [
  {
  "@type": ["CarRental", "LocalBusiness"],
- "@id": "https://fadmahsayncars.com/#business",
+ "@id": "https://www.fadmahsayncars.com/#business",
  name: "Fadma Hsayn Cars",
  alternateName: "فضمة احسين كارز",
  description: "Location de voitures dans les aéroports de Marrakech, Merzouga et Errachidia. Assurance incluse, kilométrage illimité, support 24/7.",
- url: "https://fadmahsayncars.com",
+ url: "https://www.fadmahsayncars.com",
  telephone: "+212768254033",
  email: "fadmahsayncarrs@gmail.com",
  sameAs: ["https://maps.app.goo.gl/2LELrDsP27MXXt3K9"],
- image: "https://fadmahsayncars.com/images/logo-fadma-hsayn-cars.webp",
- logo: "https://fadmahsayncars.com/images/logo-fadma-hsayn-cars.webp",
+ image: "https://www.fadmahsayncars.com/images/logo-fadma-hsayn-cars.webp",
+ logo: "https://www.fadmahsayncars.com/images/logo-fadma-hsayn-cars.webp",
  priceRange: "300-600 MAD",
  currenciesAccepted: "MAD",
  paymentAccepted: "Cash, Credit Card",
@@ -127,12 +127,12 @@ export default function RootLayout({
  },
  {
  "@type": "Organization",
- "@id": "https://fadmahsayncars.com/#organization",
+ "@id": "https://www.fadmahsayncars.com/#organization",
  name: "Fadma Hsayn Cars",
- url: "https://fadmahsayncars.com",
+ url: "https://www.fadmahsayncars.com",
  logo: {
  "@type": "ImageObject",
- url: "https://fadmahsayncars.com/images/logo-fadma-hsayn-cars.webp",
+ url: "https://www.fadmahsayncars.com/images/logo-fadma-hsayn-cars.webp",
  },
  contactPoint: {
  "@type": "ContactPoint",
@@ -144,10 +144,10 @@ export default function RootLayout({
  },
  {
  "@type": "WebSite",
- "@id": "https://fadmahsayncars.com/#website",
- url: "https://fadmahsayncars.com",
+ "@id": "https://www.fadmahsayncars.com/#website",
+ url: "https://www.fadmahsayncars.com",
  name: "Fadma Hsayn Cars",
- publisher: { "@id": "https://fadmahsayncars.com/#organization" },
+ publisher: { "@id": "https://www.fadmahsayncars.com/#organization" },
  inLanguage: "fr-MA",
  },
  ],

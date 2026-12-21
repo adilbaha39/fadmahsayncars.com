@@ -102,7 +102,7 @@ export default function VehiclePage({ locale, car }: { locale: Locale; car: Car 
  const u = ui[locale];
  const lp = (p: string) => localizedPath(p, locale);
  const desc = getCarDescription(car.slug, locale) || car.description;
- const base = "https://fadmahsayncars.com";
+ const base = "https://www.fadmahsayncars.com";
  const path = locale === "fr" ? `/vehicules/${car.slug}`: `/${locale}/vehicules/${car.slug}`;
 
  const schema = {
