@@ -2,7 +2,7 @@ import Link from "next/link";
 import { cars, type Car } from "@/data/cars";
 import { getCarDescription } from "@/data/cars-i18n";
 import { getDict } from "@/data/i18n-dict";
-import { localizedPath, type Locale } from "@/lib/i18n";
+import {localizedPath, type Locale, marrakechPath, merzougaPath, errachidiaPath } from "@/lib/i18n";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Breadcrumb from "@/components/Breadcrumb";
@@ -211,13 +211,13 @@ export default function VehiclePage({ locale, car }: { locale: Locale; car: Car 
  <div className="mt-12">
  <h3 className="text-xl font-bold text-[var(--blue)] mb-4">{u.availableAt}</h3>
  <div className="flex flex-wrap gap-3">
- <Link href={lp("/location-voiture-marrakech")} className="px-4 py-2 bg-gray-100 rounded-lg text-sm hover:bg-[var(--red)] hover:text-white transition">
+ <Link href={marrakechPath(locale)} className="px-4 py-2 bg-gray-100 rounded-lg text-sm hover:bg-[var(--red)] hover:text-white transition">
  {t.nav.marrakech}
  </Link>
- <Link href={lp("/location-voiture-merzouga")} className="px-4 py-2 bg-gray-100 rounded-lg text-sm hover:bg-[var(--red)] hover:text-white transition">
+ <Link href={merzougaPath(locale)} className="px-4 py-2 bg-gray-100 rounded-lg text-sm hover:bg-[var(--red)] hover:text-white transition">
  {t.nav.merzouga}
  </Link>
- <Link href={lp("/location-voiture-errachidia")} className="px-4 py-2 bg-gray-100 rounded-lg text-sm hover:bg-[var(--red)] hover:text-white transition">
+ <Link href={errachidiaPath(locale)} className="px-4 py-2 bg-gray-100 rounded-lg text-sm hover:bg-[var(--red)] hover:text-white transition">
  {t.nav.errachidia}
  </Link>
  </div>

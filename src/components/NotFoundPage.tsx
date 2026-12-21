@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { localizedPath, type Locale } from "@/lib/i18n";
+import { localizedPath, type Locale, marrakechPath, merzougaPath, contactPath } from "@/lib/i18n";
 import { getDict } from "@/data/i18n-dict";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -62,19 +62,19 @@ export default function NotFoundPage({ locale }: { locale: Locale }) {
  {c.home}
  </Link>
  <Link
- href={lp("/location-voiture-marrakech")}
+ href={marrakechPath(locale)}
  className="px-6 py-3 border border-[var(--blue)] text-[var(--blue)] font-bold rounded-lg hover:bg-[var(--blue)] hover:text-white transition"
  >
  {c.marrakech}
  </Link>
  <Link
- href={lp("/location-voiture-merzouga")}
+ href={merzougaPath(locale)}
  className="px-6 py-3 border border-[var(--blue)] text-[var(--blue)] font-bold rounded-lg hover:bg-[var(--blue)] hover:text-white transition"
  >
  {c.merzouga}
  </Link>
  <Link
- href={lp("/contact")}
+ href={contactPath(locale)}
  className="px-6 py-3 border border-gray-300 text-gray-700 font-bold rounded-lg hover:border-[var(--blue)] hover:text-[var(--blue)] transition"
  >
  {c.contact}

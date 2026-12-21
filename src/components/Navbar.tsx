@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { getDict } from "@/data/i18n-dict";
-import { localizedPath, type Locale } from "@/lib/i18n";
+import { localizedPath, type Locale, marrakechPath, merzougaPath, errachidiaPath, oneWayPath, faqPath, conditionsPath, contactPath, blogPath } from "@/lib/i18n";
 import LanguageSwitcher from "./LanguageSwitcher";
 
 export default function Navbar({ locale = "fr" as Locale }: { locale?: Locale }) {
@@ -19,15 +19,15 @@ export default function Navbar({ locale = "fr" as Locale }: { locale?: Locale })
  }, []);
 
  const links = [
- { href: "/", label: t.home },
- { href: "/location-voiture-marrakech", label: t.marrakech },
- { href: "/location-voiture-merzouga", label: t.merzouga },
- { href: "/location-voiture-errachidia", label: t.errachidia },
- { href: "/location-voiture-aller-simple", label: t.oneWay },
- { href: "/faq", label: t.faq },
- { href: "/blog", label: t.blog },
- { href: "/conditions", label: t.conditions },
- { href: "/contact", label: t.contact },
+ { href: localizedPath("/", locale), label: t.home },
+ { href: marrakechPath(locale), label: t.marrakech },
+ { href: merzougaPath(locale), label: t.merzouga },
+ { href: errachidiaPath(locale), label: t.errachidia },
+ { href: oneWayPath(locale), label: t.oneWay },
+ { href: faqPath(locale), label: t.faq },
+ { href: blogPath(locale), label: t.blog },
+ { href: conditionsPath(locale), label: t.conditions },
+ { href: contactPath(locale), label: t.contact },
  ];
 
  return (

@@ -1,7 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { getDict } from "@/data/i18n-dict";
-import { localizedPath, type Locale } from "@/lib/i18n";
+import {localizedPath, type Locale, marrakechPath, merzougaPath, errachidiaPath } from "@/lib/i18n";
 import Link from "next/link";
 
 const copy: Record<Locale, { title: string; intro: string; agenciesTitle: string; hours: string }> = {
@@ -81,15 +81,15 @@ export default function ContactPage({ locale }: { locale: Locale }) {
  <h2 className="font-bold text-[var(--blue)] text-xl mb-4">{c.agenciesTitle}</h2>
  <ul className="space-y-3 text-gray-700">
  <li>
- <Link href={lp("/location-voiture-merzouga")} className="font-semibold text-[var(--red)] hover:underline">{t.nav.merzouga}</Link>
+ <Link href={merzougaPath(locale)} className="font-semibold text-[var(--red)] hover:underline">{t.nav.merzouga}</Link>
  <span className="block text-sm text-gray-500">{t.common.agencyMerzouga}</span>
  </li>
  <li>
- <Link href={lp("/location-voiture-marrakech")} className="font-semibold text-[var(--red)] hover:underline">{t.nav.marrakech}</Link>
+ <Link href={marrakechPath(locale)} className="font-semibold text-[var(--red)] hover:underline">{t.nav.marrakech}</Link>
  <span className="block text-sm text-gray-500">{t.common.deliveryMarrakech}</span>
  </li>
  <li>
- <Link href={lp("/location-voiture-errachidia")} className="font-semibold text-[var(--red)] hover:underline">{t.nav.errachidia}</Link>
+ <Link href={errachidiaPath(locale)} className="font-semibold text-[var(--red)] hover:underline">{t.nav.errachidia}</Link>
  <span className="block text-sm text-gray-500">{t.common.deliveryErrachidia}</span>
  </li>
  </ul>

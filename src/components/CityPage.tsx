@@ -2,7 +2,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { getDict } from "@/data/i18n-dict";
-import { localizedPath, type Locale } from "@/lib/i18n";
+import { localizedPath, type Locale, marrakechPath, merzougaPath, oneWayPath, faqPath, conditionsPath, contactPath } from "@/lib/i18n";
 
 export type CityKey = "marrakech" | "merzouga" | "errachidia" | "oneWay";
 
@@ -46,90 +46,138 @@ const body: Record<CityKey, Record<Locale, { h2: string; p: string }[]>> = {
  marrakech: {
  fr: [
  {
- h2: "Location de voiture à l'aéroport de Marrakech Menara",
- p: "Fadma Hsayn Cars propose la location de voiture avec livraison à l'aéroport de Marrakech Menara. Dès votre arrivée, vous pouvez récupérer un véhicule adapté à vos besoins: citadine, berline ou SUV. Les frais de livraison à l'aéroport de Marrakech s'élèvent à. Notre agence principale se trouve à Merzouga; le service à Marrakech est organisé pour vous faire gagner du temps dès la sortie de l'avion.",
+ h2: "Location voiture aéroport Marrakech Menara",
+ p: "La location de voiture à Marrakech commence souvent dès la sortie de l'aéroport Menara. Fadma Hsayn Cars organise la prise en charge sur place pour que vous récupériez votre véhicule rapidement après l'atterrissage, sans perdre de temps en navette ou en files d'attente inutiles. Que vous veniez pour un court séjour en médina ou pour un grand trajet vers le Sud, nous préparons une citadine, une berline ou un SUV selon vos besoins. Indiquez-nous votre numéro de vol et votre heure d'arrivée : nous coordonnons la remise du véhicule et vous expliquons le contrat, l'assurance et l'état des lieux avant le départ. Le tarif de prise en charge à l'aéroport se confirme sur WhatsApp selon la période et le modèle choisi.",
  },
  {
- h2: "Une flotte pour la ville et les road trips",
- p: "Notre flotte comprend des modèles économiques et des SUV robustes (Dacia Duster, Hyundai Creta, Hyundai Tucson, Renault Clio, Dacia Logan, Jogger 7 places, etc.). Que vous restiez à Marrakech ou que vous partiez vers Merzouga, Ouarzazate ou le désert, nous vous aidons à choisir le véhicule le plus adapté au nombre de passagers, aux bagages et au type de routes.",
+ h2: "Location voiture centre-ville et médina de Marrakech",
+ p: "Besoin d'une location voiture Marrakech en centre-ville, près de Gueliz, de l'Hivernage ou à proximité de la médina ? Nous pouvons convenir d'un point de remise pratique pour éviter de circuler inutilement dans les rues étroites. Une petite voiture manuelle ou automatique convient très bien aux déplacements urbains, aux restaurants, aux riads et aux excursions d'une journée (Ourika, Essaouira, Ouarzazate). Pour les familles ou les bagages volumineux, un Jogger 7 places ou un SUV offre plus d'espace tout en restant simple à conduire sur les grands axes de la ville.",
  },
  {
- h2: "Conditions claires et transparentes",
- p: "L'assurance est incluse dans le tarif. Le kilométrage est illimité. La caution s'élève à 20 000 MAD (chèque, espèces ou carte) et est restituée si aucun dommage n'est constaté. L'annulation est gratuite jusqu'à 48 heures avant la prise en charge. Un permis valide avec au moins 2 ans d'ancienneté est requis; le permis national des visiteurs étrangers est accepté.",
+ h2: "Quelle voiture choisir à Marrakech ?",
+ p: "Notre flotte pour Marrakech mélange économie et polyvalence : Dacia Sandero, Logan et Clio pour la ville et le budget maîtrisé ; Dacia Duster, Hyundai Creta ou Tucson pour les routes de montagne et le confort sur longue distance ; Jogger pour les groupes. La location voiture Marrakech avec kilométrage illimité vous laisse libre d'enchaîner médina, Atlas et routes du Sud sans surveiller le compteur. Tous les véhicules sont assurés dans le cadre du contrat ; nous vous indiquons clairement ce qui est inclus et ce qui reste à votre charge (franchise, options éventuelles) avant la signature.",
  },
  {
- h2: "Aller simple Marrakech → Merzouga",
- p: "Vous pouvez récupérer la voiture à Marrakech et la restituer à Merzouga (location aller simple), selon disponibilités et conditions. C'est la solution idéale pour un road trip vers Erg Chebbi sans revenir au point de départ. Un supplément peut s'appliquer selon les dates et le véhicule — à confirmer avant réservation via WhatsApp.",
+ h2: "Aller simple Marrakech → Merzouga et road trips",
+ p: "Beaucoup de voyageurs cherchent une location voiture Marrakech pour rejoindre Merzouga et les dunes d'Erg Chebbi sans revenir au point de départ. L'aller simple est possible selon les dates et le véhicule : vous prenez la voiture à Marrakech (aéroport ou point convenu) et vous la restituez à notre agence principale à Merzouga. C'est la formule idéale pour un road trip Marrakech–Ouarzazate–Merzouga ou pour enchaîner désert et nuits en campement. Un supplément peut s'appliquer ; nous le calculons à l'avance et vous l'envoyons par écrit sur WhatsApp avant toute réservation.",
  },
  {
- h2: "Comment réserver ?",
- p: "Contactez-nous sur WhatsApp (+212 7 68 25 40 33) en indiquant vos dates, l'heure d'arrivée du vol si besoin, le type de véhicule souhaité et le lieu de restitution. Nous confirmons la disponibilité, le tarif et les conditions par écrit avant votre arrivée.",
+ h2: "Documents, caution et conditions",
+ p: "Pour une location voiture à Marrakech, prévoyez un permis de conduire valide avec au moins deux ans d'ancienneté (permis national étranger accepté pour les visiteurs). Une pièce d'identité ou un passeport est demandé. La caution s'élève à 20 000 MAD (espèces, chèque ou carte) et vous est rendue si aucun dommage n'est constaté à la restitution. L'assurance est incluse dans le tarif journalier affiché ; le kilométrage est illimité. L'annulation est gratuite jusqu'à 48 heures avant la prise en charge. Les conditions détaillées restent celles du contrat remis le jour J — posez toutes vos questions avant de confirmer.",
+ },
+ {
+ h2: "Pourquoi louer avec Fadma Hsayn Cars à Marrakech ?",
+ p: "Nous ne sommes pas une grande plateforme anonyme : Fadma Hsayn Cars est une agence marocaine basée à Merzouga, avec un service organisé à Marrakech et à Errachidia pour les voyageurs qui atterrissent au Nord ou au Sud-Est. Vous parlez à une équipe réelle, vous recevez une confirmation claire, et vous savez où rendre le véhicule. Les tarifs démarrent dès 300 MAD/jour selon le modèle et la saison. L'objectif est simple : une location voiture Marrakech fiable, transparente, adaptée à la médina comme au désert, avec un contact direct sur WhatsApp du premier message jusqu'à la restitution.",
+ },
+ {
+ h2: "FAQ — location voiture Marrakech",
+ p: "Peut-on récupérer la voiture à l'aéroport Menara ? Oui, la prise en charge aéroport est organisée sur réservation. Peut-on restituer à Merzouga ? Oui, en aller simple selon disponibilité. Quels documents ? Permis (2 ans min.) et pièce d'identité. L'assurance et le kilométrage sont-ils inclus ? Oui, dans le tarif de base indiqué. Comment réserver ? Envoyez dates, lieu de prise en charge, lieu de restitution, type de véhicule et heure de vol éventuelle au +212 7 68 25 40 33 : nous confirmons disponibilité et prix par écrit avant votre arrivée.",
+ },
+ {
+ h2: "Réserver votre location voiture à Marrakech",
+ p: "Le moyen le plus rapide est WhatsApp (+212 7 68 25 40 33). Indiquez la date et l'heure de prise en charge (vol Menara ou centre-ville), la date de restitution, le lieu de retour (Marrakech ou Merzouga), le nombre de passagers et le type de voiture souhaité. Nous vérifions le planning, nous vous proposons un véhicule disponible et nous vous renvoyons un récapitulatif clair. Une fois d'accord, votre location voiture Marrakech est réservée — vous n'avez plus qu'à arriver et prendre la route.",
  },
  ],
  en: [
  {
  h2: "Car rental at Marrakech Menara Airport",
- p: "Fadma Hsayn Cars offers car rental with delivery at Marrakech Menara Airport. On arrival, you can pick up a vehicle suited to your needs: city car, sedan or SUV. Delivery at Marrakech airport available — ask for the rate. Our main agency is in Merzouga; the Marrakech service is organised so you save time as soon as you leave the plane.",
+ p: "Car rental in Marrakech often starts right after you land at Menara Airport. Fadma Hsayn Cars arranges airport pickup so you can collect your vehicle quickly after arrival, without long shuttle waits. Whether you are staying a few days in the medina or driving south, we prepare a city car, sedan or SUV to match your trip. Share your flight number and arrival time: we coordinate handover and explain the contract, insurance and vehicle condition before you leave. Airport pickup pricing is confirmed on WhatsApp according to season and model.",
  },
  {
- h2: "A fleet for the city and road trips",
- p: "Our fleet includes economy models and sturdy SUVs (Dacia Duster, Hyundai Creta, Hyundai Tucson, Renault Clio, Dacia Logan, Jogger 7 seats, etc.). Whether you stay in Marrakech or head to Merzouga, Ouarzazate or the desert, we help you choose the right vehicle for passengers, luggage and road type.",
+ h2: "Car rental in Marrakech city centre and medina area",
+ p: "Need car rental Marrakech near Gueliz, Hivernage or close to the medina? We can agree a convenient handover point so you avoid unnecessary driving in narrow streets. A compact manual or automatic car works well for city trips, riads, restaurants and day excursions (Ourika, Essaouira, Ouarzazate). For families or larger luggage, a 7-seat Jogger or an SUV gives more space while remaining easy to drive on the main roads of Marrakech.",
  },
  {
- h2: "Clear and transparent conditions",
- p: "Insurance is included. Mileage is unlimited. The deposit is 20,000 MAD (cheque, cash or card) and is returned if no damage is found. Free cancellation up to 48 hours before pickup. A valid licence held for at least 2 years is required; foreign visitors' national licences are accepted.",
+ h2: "Which car should you choose in Marrakech?",
+ p: "Our Marrakech fleet mixes economy and flexibility: Dacia Sandero, Logan and Renault Clio for the city and a controlled budget; Dacia Duster, Hyundai Creta or Tucson for mountain roads and long-distance comfort; Jogger for groups. Car rental Marrakech with unlimited mileage lets you combine medina, Atlas and southern routes without watching the odometer. Vehicles are covered under the rental contract; we clearly state what is included and what remains your responsibility (excess, optional extras) before you sign.",
  },
  {
- h2: "One-way Marrakech → Merzouga",
- p: "You can pick up the car in Marrakech and return it in Merzouga (one-way rental), subject to availability and conditions. Ideal for a road trip to Erg Chebbi without going back to the start. A supplement may apply depending on dates and vehicle — confirm before booking on WhatsApp.",
+ h2: "One-way Marrakech → Merzouga and road trips",
+ p: "Many travellers want car rental Marrakech to reach Merzouga and the Erg Chebbi dunes without returning to the start point. One-way rental is available depending on dates and vehicle: pick up in Marrakech (airport or agreed point) and drop off at our main agency in Merzouga. Ideal for a Marrakech–Ouarzazate–Merzouga road trip or desert camps. A supplement may apply; we calculate it in advance and send it in writing on WhatsApp before any booking.",
  },
  {
- h2: "How to book?",
- p: "Contact us on WhatsApp (+212 7 68 25 40 33) with your dates, flight arrival time if needed, preferred vehicle and return location. We confirm availability, price and terms in writing before you arrive.",
+ h2: "Documents, deposit and rental conditions",
+ p: "For car rental in Marrakech, bring a valid driving licence held for at least two years (foreign national licences accepted for visitors) and an ID or passport. The deposit is 20,000 MAD (cash, cheque or card) and is returned if no damage is found at drop-off. Insurance is included in the daily rate shown; mileage is unlimited. Free cancellation up to 48 hours before pickup. Full terms are those of the contract handed over on the day — ask every question before you confirm.",
+ },
+ {
+ h2: "Why rent with Fadma Hsayn Cars in Marrakech?",
+ p: "We are not an anonymous booking platform: Fadma Hsayn Cars is a Moroccan agency based in Merzouga, with organised service in Marrakech and Errachidia for travellers landing in the north or south-east. You speak to a real team, you get a clear confirmation, and you know where to return the car. Rates start from 300 MAD/day depending on model and season. The goal is simple: reliable car rental Marrakech, transparent conditions, suited to the medina and the desert, with direct WhatsApp contact from the first message to drop-off.",
+ },
+ {
+ h2: "FAQ — car rental Marrakech",
+ p: "Can I pick up at Menara Airport? Yes, airport handover is arranged on booking. Can I return in Merzouga? Yes, as a one-way rental subject to availability. Which documents? Licence (min. 2 years) and ID. Are insurance and mileage included? Yes, in the base rate quoted. How to book? Send dates, pickup place, return place, vehicle type and flight time if any to +212 7 68 25 40 33 — we confirm availability and price in writing before you arrive.",
+ },
+ {
+ h2: "Book your car rental in Marrakech",
+ p: "The fastest way is WhatsApp (+212 7 68 25 40 33). Share pickup date and time (Menara flight or city centre), return date, return location (Marrakech or Merzouga), number of passengers and preferred car type. We check the schedule, propose an available vehicle and send a clear summary. Once you agree, your car rental Marrakech is reserved — you only need to arrive and hit the road.",
  },
  ],
  ar: [
  {
  h2: "كراء السيارات في مطار مراكش المنارة",
- p: "تقدم Fadma Hsayn Cars كراء السيارات مع التوصيل في مطار مراكش المنارة. عند وصولك يمكنك استلام سيارة تناسب احتياجك: حضرية أو سيدان أو SUV. رسوم التوصيل في مطار مراكش. وكالتنا الرئيسية في مرزوكة؛ خدمة مراكش منظمة لتوفير الوقت فور خروجك من الطائرة.",
+ p: "غالباً ما يبدأ كراء السيارات في مراكش مباشرة بعد الهبوط في مطار المنارة. تنظّم Fadma Hsayn Cars الاستلام في المطار لتستلم سيارتك بسرعة بعد الوصول دون انتظار طويل. سواء كنت ستقيم أياماً في المدينة القديمة أو ستتوجه جنوباً، نجهّز سيارة حضرية أو سيدان أو SUV حسب رحلتك. أرسل رقم الرحلة ووقت الوصول: ننسّق التسليم ونشرح العقد والتأمين وحالة السيارة قبل الانطلاق. سعر الاستلام في المطار يُؤكَّد عبر واتساب حسب الموسم والموديل.",
  },
  {
- h2: "أسطول للمدينة والرحلات البرية",
- p: "يشمل أسطولنا طرازات اقتصادية وSUV قوية (داسيا داستر، هيونداي كريتا، هيونداي توسان، رينو كليو، داسيا لوغان، جوغر 7 مقاعد.). سواء بقيت في مراكش أو توجهت إلى مرزوكة أو ورزازات أو الصحراء، نساعدك في اختيار السيارة الأنسب لعدد الركاب والأمتعة ونوع الطرق.",
+ h2: "كراء السيارات في وسط مراكش وقرب المدينة القديمة",
+ p: "تحتاج كراء السيارات مراكش قرب كيلز أو الإقامة أو قرب المدينة القديمة؟ يمكننا الاتفاق على نقطة تسليم مريحة لتجنّب القيادة في الأزقة الضيقة. سيارة صغيرة يدوية أو أوتوماتيك مناسبة للتنقل في المدينة والرياض والمطاعم ورحلات اليوم الواحد (أوريكا، الصويرة، ورزازات). للعائلات أو الأمتعة الكثيرة، Jogger بـ 7 مقاعد أو SUV تعطي مساحة أكبر مع سهولة القيادة على المحاور الرئيسية لمراكش.",
  },
  {
- h2: "شروط واضحة وشفافة",
- p: "التأمين مشمول في السعر. الكيلومترات غير محدودة. الوديعة 20 000 درهم (شيك أو نقد أو بطاقة) وتُسترجع إن لم يُلاحظ ضرر. إلغاء مجاني حتى 48 ساعة قبل الاستلام. رخصة سارية منذ سنتين على الأقل مطلوبة؛ تُقبل رخصة الزوار الأجانب الوطنية.",
+ h2: "أي سيارة تختار في مراكش؟",
+ p: "يجمع أسطولنا في مراكش بين الاقتصاد والمرونة: داسيا سانديرو ولوغان ورينو كليو للمدينة والميزانية المضبوطة؛ داسيا داستر وهيونداي كريتا أو توسان لطرق الجبل والراحة في المسافات الطويلة؛ Jogger للمجموعات. كراء السيارات مراكش مع كيلومترات غير محدودة يتيح لك الجمع بين المدينة والأطلس والطرق الجنوبية دون مراقبة العداد. السيارات مشمولة بعقد الكراء؛ نوضح ما هو مشمول وما يبقى على عاتقك (التحمل، الإضافات) قبل التوقيع.",
  },
  {
- h2: "اتجاه واحد مراكش ← مرزوكة",
- p: "يمكنك استلام السيارة في مراكش وإرجاعها في مرزوكة (كراء باتجاه واحد) حسب التوفر والشروط. حل مثالي لرحلة نحو إرغ شبي دون العودة لنقطة البداية. قد يُطبق مكمل حسب التواريخ والسيارة — أكّد قبل الحجز عبر واتساب.",
+ h2: "اتجاه واحد مراكش ← مرزوكة والرحلات البرية",
+ p: "كثير من المسافرين يريدون كراء السيارات مراكش للوصول إلى مرزوكة وكثبان إرغ شبي دون العودة لنقطة الانطلاق. الاتجاه الواحد متاح حسب التواريخ والسيارة: تستلم في مراكش (المطار أو نقطة متفق عليها) وترجع في وكالتنا الرئيسية بمرزوكة. مثالي لرحلة مراكش–ورزازات–مرزوكة أو مخيمات الصحراء. قد يُطبَّق مكمل؛ نحسبه مسبقاً ونرسله كتابياً عبر واتساب قبل أي حجز.",
  },
  {
- h2: "كيف تحجز؟",
- p: "تواصل معنا عبر واتساب (+212 7 68 25 40 33) مع التواريخ ووقت وصول الرحلة إن لزم ونوع السيارة ومكان الإرجاع. نؤكد التوفر والسعر والشروط كتابياً قبل وصولك.",
+ h2: "الوثائق والوديعة وشروط الكراء",
+ p: "لكراء سيارة في مراكش، أحضر رخصة سياقة سارية منذ سنتين على الأقل (تُقبل رخصة الزوار الأجانب الوطنية) وبطاقة هوية أو جواز سفر. الوديعة 20 000 درهم (نقد أو شيك أو بطاقة) وتُسترجع إن لم يُلاحظ ضرر عند الإرجاع. التأمين مشمول في السعر اليومي المعروض؛ الكيلومترات غير محدودة. إلغاء مجاني حتى 48 ساعة قبل الاستلام. الشروط الكاملة هي شروط العقد المسلَّم يوم الاستلام — اسأل عن كل شيء قبل التأكيد.",
+ },
+ {
+ h2: "لماذا Fadma Hsayn Cars في مراكش؟",
+ p: "لسنا منصة حجز مجهولة: Fadma Hsayn Cars وكالة مغربية مقرها مرزوكة، مع خدمة منظمة في مراكش والرشيدية للمسافرين الذين يصلون شمالاً أو جنوباً شرقياً. تتحدث مع فريق حقيقي، تتلقى تأكيداً واضحاً، وتعرف أين تُرجع السيارة. الأسعار تبدأ من 300 درهم/يوم حسب الموديل والموسم. الهدف بسيط: كراء سيارات مراكش موثوق وشفاف، يناسب المدينة والصحراء، مع تواصل مباشر عبر واتساب من أول رسالة حتى الإرجاع.",
+ },
+ {
+ h2: "أسئلة شائعة — كراء السيارات مراكش",
+ p: "هل يمكن الاستلام في مطار المنارة؟ نعم، يُنظَّم تسليم المطار عند الحجز. هل يمكن الإرجاع في مرزوكة؟ نعم، باتجاه واحد حسب التوفر. ما الوثائق؟ رخصة (سنتان على الأقل) وهوية. هل التأمين والكيلومترات مشمولان؟ نعم، في السعر الأساسي المعروض. كيف أحجز؟ أرسل التواريخ ومكان الاستلام ومكان الإرجاع ونوع السيارة ووقت الرحلة إن وُجد إلى +212 7 68 25 40 33 — نؤكد التوفر والسعر كتابياً قبل وصولك.",
+ },
+ {
+ h2: "احجز كراء سيارتك في مراكش",
+ p: "أسرع طريقة هي واتساب (+212 7 68 25 40 33). أرسل تاريخ ووقت الاستلام (رحلة المنارة أو وسط المدينة)، تاريخ الإرجاع، مكان الرجوع (مراكش أو مرزوكة)، عدد المسافرين ونوع السيارة المرغوب. نتحقق من الجدول، نقترح سيارة متاحة، ونرسل ملخصاً واضحاً. بعد موافقتك يُحجز كراء السيارات مراكش — لم يبقَ إلا الوصول والانطلاق.",
  },
  ],
  es: [
  {
  h2: "Alquiler de coche en el aeropuerto Marrakech Menara",
- p: "Fadma Hsayn Cars ofrece alquiler de coches con entrega en el aeropuerto Marrakech Menara. A su llegada puede recoger un vehículo según sus necesidades: utilitario, sedán o SUV. La entrega en el aeropuerto de Marrakech cuesta. Nuestra agencia principal está en Merzouga; el servicio en Marrakech está organizado para ahorrarle tiempo al salir del avión.",
+ p: "El alquiler de coche en Marrakech suele empezar nada más aterrizar en el aeropuerto Menara. Fadma Hsayn Cars organiza la recogida en el aeropuerto para que recoja su vehículo con rapidez, sin largas esperas de lanzadera. Tanto si se queda unos días en la medina como si conduce hacia el sur, preparamos un utilitario, un sedán o un SUV según su viaje. Indique número de vuelo y hora de llegada: coordinamos la entrega y le explicamos el contrato, el seguro y el estado del vehículo antes de salir. El precio de la recogida en aeropuerto se confirma por WhatsApp según temporada y modelo.",
  },
  {
- h2: "Una flota para la ciudad y los road trips",
- p: "Nuestra flota incluye modelos económicos y SUV robustos (Dacia Duster, Hyundai Creta, Hyundai Tucson, Renault Clio, Dacia Logan, Jogger 7 plazas, etc.). Tanto si se queda en Marrakech como si parte hacia Merzouga, Ouarzazate o el desierto, le ayudamos a elegir el vehículo adecuado según pasajeros, equipaje y tipo de carreteras.",
+ h2: "Alquiler de coche en el centro y cerca de la medina de Marrakech",
+ p: "¿Necesita alquiler coche Marrakech cerca de Gueliz, Hivernage o de la medina? Podemos acordar un punto de entrega cómodo para evitar circular por calles estrechas. Un coche compacto manual o automático sirve bien para la ciudad, riads, restaurantes y excursiones de un día (Ourika, Essaouira, Ouarzazate). Para familias o mucho equipaje, un Jogger de 7 plazas o un SUV ofrece más espacio y sigue siendo fácil de conducir en las vías principales de Marrakech.",
  },
  {
- h2: "Condiciones claras y transparentes",
- p: "El seguro está incluido. El kilometraje es ilimitado. La fianza es de 20.000 MAD (cheque, efectivo o tarjeta) y se devuelve si no hay daños. Cancelación gratuita hasta 48 horas antes de la recogida. Se requiere permiso válido con al menos 2 años; se acepta el permiso nacional de visitantes extranjeros.",
+ h2: "¿Qué coche elegir en Marrakech?",
+ p: "Nuestra flota en Marrakech combina economía y versatilidad: Dacia Sandero, Logan y Renault Clio para la ciudad y un presupuesto controlado; Dacia Duster, Hyundai Creta o Tucson para carreteras de montaña y confort en larga distancia; Jogger para grupos. El alquiler coche Marrakech con kilometraje ilimitado le permite unir medina, Atlas y rutas del sur sin mirar el contador. Los vehículos están cubiertos por el contrato; indicamos con claridad qué está incluido y qué queda a su cargo (franquicia, extras) antes de firmar.",
  },
  {
- h2: "Solo ida Marrakech → Merzouga",
- p: "Puede recoger el coche en Marrakech y devolverlo en Merzouga (alquiler solo ida), según disponibilidad y condiciones. Ideal para un road trip hacia Erg Chebbi sin volver al punto de partida. Puede aplicarse un suplemento según fechas y vehículo — confirme antes de reservar por WhatsApp.",
+ h2: "Solo ida Marrakech → Merzouga y road trips",
+ p: "Muchos viajeros buscan alquiler coche Marrakech para llegar a Merzouga y las dunas de Erg Chebbi sin volver al punto de partida. El solo ida es posible según fechas y vehículo: recoge en Marrakech (aeropuerto o punto acordado) y devuelve en nuestra agencia principal en Merzouga. Ideal para un road trip Marrakech–Ouarzazate–Merzouga o campamentos en el desierto. Puede aplicarse un suplemento; lo calculamos de antemano y se lo enviamos por escrito en WhatsApp antes de reservar.",
  },
  {
- h2: "¿Cómo reservar?",
- p: "Contáctenos por WhatsApp (+212 7 68 25 40 33) indicando fechas, hora de llegada del vuelo si hace falta, tipo de vehículo y lugar de devolución. Confirmamos disponibilidad, tarifa y condiciones por escrito antes de su llegada.",
+ h2: "Documentos, fianza y condiciones",
+ p: "Para alquilar un coche en Marrakech, aporte un permiso de conducir válido con al menos dos años de antigüedad (se acepta el permiso nacional de visitantes extranjeros) y un documento de identidad o pasaporte. La fianza es de 20.000 MAD (efectivo, cheque o tarjeta) y se devuelve si no hay daños en la devolución. El seguro está incluido en la tarifa diaria indicada; el kilometraje es ilimitado. Cancelación gratuita hasta 48 horas antes de la recogida. Las condiciones completas son las del contrato entregado el día de la recogida — pregunte todo antes de confirmar.",
+ },
+ {
+ h2: "¿Por qué alquilar con Fadma Hsayn Cars en Marrakech?",
+ p: "No somos una gran plataforma anónima: Fadma Hsayn Cars es una agencia marroquí con base en Merzouga y servicio organizado en Marrakech y Errachidia para viajeros que aterrizan en el norte o el sureste. Habla con un equipo real, recibe una confirmación clara y sabe dónde devolver el coche. Las tarifas empiezan desde 300 MAD/día según modelo y temporada. El objetivo es simple: un alquiler coche Marrakech fiable y transparente, apto para la medina y el desierto, con contacto directo por WhatsApp desde el primer mensaje hasta la devolución.",
+ },
+ {
+ h2: "FAQ — alquiler coche Marrakech",
+ p: "¿Puedo recoger en el aeropuerto Menara? Sí, la entrega en aeropuerto se organiza con la reserva. ¿Puedo devolver en Merzouga? Sí, en solo ida según disponibilidad. ¿Qué documentos? Permiso (mín. 2 años) e identidad. ¿Seguro y kilometraje incluidos? Sí, en la tarifa base indicada. ¿Cómo reservar? Envíe fechas, lugar de recogida, lugar de devolución, tipo de vehículo y hora de vuelo si aplica al +212 7 68 25 40 33: confirmamos disponibilidad y precio por escrito antes de su llegada.",
+ },
+ {
+ h2: "Reserve su alquiler de coche en Marrakech",
+ p: "La forma más rápida es WhatsApp (+212 7 68 25 40 33). Indique fecha y hora de recogida (vuelo Menara o centro), fecha de devolución, lugar de retorno (Marrakech o Merzouga), número de pasajeros y tipo de coche deseado. Comprobamos la agenda, proponemos un vehículo disponible y enviamos un resumen claro. Cuando esté de acuerdo, su alquiler coche Marrakech queda reservado: solo tiene que llegar y ponerse en ruta.",
  },
  ],
  },
@@ -432,19 +480,19 @@ export default function CityPage({ locale, city }: { locale: Locale; city: CityK
  </div>
  ))}
  <p className="pt-2 border-t border-gray-100 pt-6">
- <Link href={lp("/faq")} className="text-[var(--red)] font-semibold">
+ <Link href={faqPath(locale)} className="text-[var(--red)] font-semibold">
  {t.nav.faq}
  </Link>
  {" · "}
- <Link href={lp("/conditions")} className="text-[var(--red)] font-semibold">
+ <Link href={conditionsPath(locale)} className="text-[var(--red)] font-semibold">
  {t.nav.conditions}
  </Link>
  {" · "}
- <Link href={lp("/contact")} className="text-[var(--red)] font-semibold">
+ <Link href={contactPath(locale)} className="text-[var(--red)] font-semibold">
  {t.nav.contact}
  </Link>
  {" · "}
- <Link href={lp("/location-voiture-aller-simple")} className="text-[var(--red)] font-semibold">
+ <Link href={oneWayPath(locale)} className="text-[var(--red)] font-semibold">
  {t.nav.oneWay}
  </Link>
  </p>

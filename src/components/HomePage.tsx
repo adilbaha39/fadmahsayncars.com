@@ -5,7 +5,7 @@ import Link from "next/link";
 import { cars } from "@/data/cars";
 import { getCarDescription } from "@/data/cars-i18n";
 import { getDict, getHomeUI } from "@/data/i18n-dict";
-import { localizedPath, type Locale } from "@/lib/i18n";
+import { localizedPath, type Locale, marrakechPath, merzougaPath, errachidiaPath, oneWayPath, faqPath } from "@/lib/i18n";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
@@ -51,7 +51,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
  const agencyMeta = [
  {
  id: "marrakech",
- href: "/location-voiture-marrakech",
+ href: marrakechPath(locale),
  name: t.agencyMarrakech,
  label: t.labelAirport,
  image: "location-voiture-marrakech-jamaa-elfna.webp",
@@ -59,7 +59,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
  },
  {
  id: "merzouga",
- href: "/location-voiture-merzouga",
+ href: merzougaPath(locale),
  name: t.agencyMerzouga,
  label: t.labelDesert,
  image: "location-voiture-merzouga-desert.webp",
@@ -67,7 +67,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
  },
  {
  id: "errachidia",
- href: "/location-voiture-errachidia",
+ href: errachidiaPath(locale),
  name: t.agencyErrachidia,
  label: t.labelAirport,
  image: "location-voiture-errachidia.webp",
@@ -104,17 +104,17 @@ export default function HomePage({ locale }: { locale: Locale }) {
  </h1>
  <p className="text-[14px] text-gray-600 max-w-xs mb-6">{t.heroSub}</p>
  <div className="flex flex-wrap gap-3 mb-8">
- <Link href={lp("/location-voiture-marrakech")} className="text-sm bg-[var(--blue)] text-white px-4 py-2 rounded-lg hover:bg-[var(--dark)] transition">
+ <Link href={marrakechPath(locale)} className="text-sm bg-[var(--blue)] text-white px-4 py-2 rounded-lg hover:bg-[var(--dark)] transition">
  {nav.marrakech}
  </Link>
- <Link href={lp("/location-voiture-merzouga")} className="text-sm bg-[var(--blue)] text-white px-4 py-2 rounded-lg hover:bg-[var(--dark)] transition">
+ <Link href={merzougaPath(locale)} className="text-sm bg-[var(--blue)] text-white px-4 py-2 rounded-lg hover:bg-[var(--dark)] transition">
  {nav.merzouga}
  </Link>
- <Link href={lp("/location-voiture-errachidia")} className="text-sm bg-[var(--blue)] text-white px-4 py-2 rounded-lg hover:bg-[var(--dark)] transition">
+ <Link href={errachidiaPath(locale)} className="text-sm bg-[var(--blue)] text-white px-4 py-2 rounded-lg hover:bg-[var(--dark)] transition">
  {nav.errachidia}
  </Link>
  <Link
- href={lp("/location-voiture-aller-simple")}
+ href={oneWayPath(locale)}
  className="text-sm border border-[var(--blue)] text-[var(--blue)] px-4 py-2 rounded-lg hover:bg-[var(--blue)] hover:text-white transition"
  >
  {nav.oneWay}
@@ -283,7 +283,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
  ))}
  </div>
  <div className="text-center mt-8">
- <Link href={lp("/faq")} className="text-[var(--red)] font-semibold hover:underline">
+ <Link href={faqPath(locale)} className="text-[var(--red)] font-semibold hover:underline">
  {faqLinkLabel}
  </Link>
  </div>
