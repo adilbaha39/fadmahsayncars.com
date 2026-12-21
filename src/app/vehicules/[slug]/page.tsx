@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
  return pageMetadata({
  locale,
  path: `/vehicules/${slug}`,
- title: `${prefix} ${car.fullName} | ${t.common.from} ${car.price} MAD${t.common.day}`,
+ title: `${prefix} ${car.fullName}`,
  description: desc,
  image: `/images/${car.image}`,
  });

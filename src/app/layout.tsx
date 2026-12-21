@@ -92,7 +92,7 @@ export default function RootLayout({
  "@context": "https://schema.org",
  "@graph": [
  {
- "@type": "CarRental",
+ "@type": ["CarRental", "LocalBusiness"],
  "@id": "https://fadmahsayncars.com/#business",
  name: "Fadma Hsayn Cars",
  alternateName: "فضمة احسين كارز",
@@ -104,13 +104,6 @@ export default function RootLayout({
  image: "https://fadmahsayncars.com/images/logo-fadma-hsayn-cars.webp",
  logo: "https://fadmahsayncars.com/images/logo-fadma-hsayn-cars.webp",
  priceRange: "300-600 MAD",
- aggregateRating: {
- "@type": "AggregateRating",
- ratingValue: "5.0",
- bestRating: "5",
- worstRating: "1",
- reviewCount: "29",
- },
  currenciesAccepted: "MAD",
  paymentAccepted: "Cash, Credit Card",
  openingHoursSpecification: {
