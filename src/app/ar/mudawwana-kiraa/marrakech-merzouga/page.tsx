@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Breadcrumb from "@/components/Breadcrumb";
 import { pageMetadata } from "@/lib/seo";
+import Icon from "@/components/Icon";
 
 const PAGE_URL = "https://www.fadmahsayncars.com/ar/blog/marrakech-merzouga";
 const TITLE = "كراء سيارة مراكش–مرزوكة: دليل الاتجاه الواحد";
@@ -145,14 +146,14 @@ export default function Page() {
  <h2 className="text-2xl font-extrabold mb-3">مستعد لتخطيط مراكش ← مرزوكة؟</h2>
  <p className="text-white/90 mb-6 max-w-xl mx-auto">تواصل مع Fadma Hsayn Cars عبر واتساب للتحقق من الشروط والسيارات المتوفرة وعرض لتواريخك.</p>
  <a href="https://wa.me/212768254033" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-[var(--red)] text-white font-bold px-8 py-3 rounded-lg">
- اطلب عرضاً عبر واتساب <i className="fa-brands fa-whatsapp text-xl" />
+ اطلب عرضاً عبر واتساب <Icon name="whatsapp" className="text-xl" />
  </a>
  </div>
  </article>
  </main>
  <Footer locale="ar" />
  <a href="https://wa.me/212768254033" className="fixed bottom-6 right-6 z-50 w-14 h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center text-2xl shadow-lg" aria-label="WhatsApp">
- <i className="fa-brands fa-whatsapp" />
+ <Icon name="whatsapp" className="" />
  </a>
  </>
  );

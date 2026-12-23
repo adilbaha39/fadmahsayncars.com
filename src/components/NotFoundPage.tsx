@@ -3,6 +3,7 @@ import { localizedPath, type Locale, marrakechPath, merzougaPath, contactPath } 
 import { getDict } from "@/data/i18n-dict";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import Icon from "@/components/Icon";
 
 const copy: Record<
  Locale,
@@ -85,7 +86,7 @@ export default function NotFoundPage({ locale }: { locale: Locale }) {
  rel="noopener noreferrer"
  className="px-6 py-3 bg-[#25D366] text-white font-bold rounded-lg hover:opacity-90 transition inline-flex items-center gap-2"
  >
- <i className="fa-brands fa-whatsapp" /> WhatsApp
+ <Icon name="whatsapp" className="" /> WhatsApp
  </a>
  </div>
  <p className="mt-10 text-sm text-gray-400">{t.common.agencyMerzouga}</p>

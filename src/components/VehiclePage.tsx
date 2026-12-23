@@ -6,6 +6,7 @@ import {localizedPath, type Locale, marrakechPath, merzougaPath, errachidiaPath 
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Breadcrumb from "@/components/Breadcrumb";
+import Icon from "@/components/Icon";
 
 const ui: Record<
  Locale,
@@ -203,7 +204,7 @@ export default function VehiclePage({ locale, car }: { locale: Locale; car: Car 
  rel="noopener noreferrer"
  className="inline-flex items-center gap-2 bg-[var(--red)] hover:bg-[#c01820] text-white font-bold px-8 py-4 rounded-lg transition w-full justify-center"
  >
- {u.reserve} <i className="fa-brands fa-whatsapp text-xl" />
+ {u.reserve} <Icon name="whatsapp" className="text-xl" />
  </a>
  </div>
  </div>
@@ -261,7 +262,7 @@ export default function VehiclePage({ locale, car }: { locale: Locale; car: Car 
  className="fixed bottom-6 right-6 z-50 w-14 h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition text-2xl"
  aria-label="WhatsApp"
  >
- <i className="fa-brands fa-whatsapp" />
+ <Icon name="whatsapp" className="" />
  </a>
  </>
  );

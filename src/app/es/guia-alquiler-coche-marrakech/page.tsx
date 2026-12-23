@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Breadcrumb from "@/components/Breadcrumb";
 import { pageMetadata } from "@/lib/seo";
+import Icon from "@/components/Icon";
 
 const PAGE_URL = "https://www.fadmahsayncars.com/es/guia-alquiler-coche-marrakech";
 const TITLE = "Alquiler de coches en Marrakech: precios, documentos y consejos";
@@ -171,7 +172,7 @@ export default function Page() {
             <h2 className="text-2xl font-extrabold mb-3">¿Listo para alquilar un coche en Marrakech?</h2>
             <p className="text-white/90 mb-6 max-w-xl mx-auto">Pida su presupuesto por WhatsApp o revise nuestras páginas para más detalles.</p>
             <a href="https://wa.me/212768254033" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-[var(--red)] text-white font-bold px-8 py-3 rounded-lg">
-              Pedir presupuesto por WhatsApp <i className="fa-brands fa-whatsapp text-xl" />
+              Pedir presupuesto por WhatsApp <Icon name="whatsapp" className="text-xl" />
             </a>
             <div className="flex flex-wrap justify-center gap-4 mt-6 text-sm">
               <Link href="/es/alquiler-coche-marrakech" className="underline">Alquiler de coche en Marrakech</Link>

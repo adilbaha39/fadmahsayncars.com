@@ -3,6 +3,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Breadcrumb from "@/components/Breadcrumb";
+import Icon from "@/components/Icon";
 
 const PAGE_URL = "https://www.fadmahsayncars.com/blog/marrakech-merzouga";
 const TITLE = "Location voiture Marrakech-Merzouga: aller simple";
@@ -506,7 +507,7 @@ export default function BlogMarrakechMerzouga() {
  className="inline-flex items-center gap-2 bg-[var(--red)] hover:bg-[#c01820] text-white font-bold px-8 py-3 rounded-lg transition"
  >
  Demander un devis sur WhatsApp{" "}
- <i className="fa-brands fa-whatsapp text-xl" />
+ <Icon name="whatsapp" className="text-xl" />
  </a>
  </div>
 
@@ -552,7 +553,7 @@ export default function BlogMarrakechMerzouga() {
  className="fixed bottom-6 right-6 z-50 w-14 h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-lg text-2xl"
  aria-label="WhatsApp"
  >
- <i className="fa-brands fa-whatsapp" />
+ <Icon name="whatsapp" className="" />
  </a>
  </>
  );

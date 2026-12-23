@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Breadcrumb from "@/components/Breadcrumb";
 import { pageMetadata } from "@/lib/seo";
+import Icon from "@/components/Icon";
 
 const PAGE_URL = "https://www.fadmahsayncars.com/guide-location-voiture-marrakech";
 const TITLE = "Location de voiture à Marrakech : prix, documents et conseils";
@@ -171,7 +172,7 @@ export default function Page() {
             <h2 className="text-2xl font-extrabold mb-3">Prêt à louer une voiture à Marrakech ?</h2>
             <p className="text-white/90 mb-6 max-w-xl mx-auto">Demandez votre devis sur WhatsApp, ou consultez nos pages pour plus de détails.</p>
             <a href="https://wa.me/212768254033" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-[var(--red)] text-white font-bold px-8 py-3 rounded-lg">
-              Demander un devis sur WhatsApp <i className="fa-brands fa-whatsapp text-xl" />
+              Demander un devis sur WhatsApp <Icon name="whatsapp" className="text-xl" />
             </a>
             <div className="flex flex-wrap justify-center gap-4 mt-6 text-sm">
               <Link href="/location-voiture-marrakech" className="underline">Location voiture Marrakech</Link>

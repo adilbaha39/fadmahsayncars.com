@@ -8,6 +8,7 @@ import { getDict, getHomeUI } from "@/data/i18n-dict";
 import { localizedPath, type Locale, marrakechPath, merzougaPath, errachidiaPath, oneWayPath, faqPath } from "@/lib/i18n";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import Icon from "@/components/Icon";
 
 export default function HomePage({ locale }: { locale: Locale }) {
  const t = getHomeUI(locale);
@@ -128,7 +129,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
  ].map((b, i) => (
  <div key={i} className="flex flex-col items-center gap-2 text-center">
  <div className="w-11 h-11 bg-white rounded-full flex items-center justify-center shadow-md text-[var(--blue)] text-lg">
- <i className={`fa-solid ${b.icon}`} />
+ <Icon name={b.icon.replace(/^fa-/, "")} />
  </div>
  <span className="text-[11px] font-medium max-w-[70px]">{b.text}</span>
  </div>
@@ -161,7 +162,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
  onClick={() => openBooking()}
  className="bg-gradient-to-r from-[var(--red)] to-[#c01820] text-white font-bold text-[12px] uppercase px-6 py-3 rounded-md flex items-center gap-2 hover:shadow-lg transition"
  >
- {t.bookNow} <i className="fa-solid fa-arrow-right" />
+ {t.bookNow} <Icon name="arrow-right" className="" />
  </button>
  </div>
  </div>
@@ -182,12 +183,12 @@ export default function HomePage({ locale }: { locale: Locale }) {
  <img src={`/images/${a.image}`} alt={a.name} className="w-full h-48 object-cover group-hover:scale-105 transition duration-500" />
  <div className="p-5 relative">
  <div className="absolute -top-5 left-5 w-11 h-11 bg-white rounded-full flex items-center justify-center shadow border-2 border-gray-200 text-[var(--blue)] group-hover:border-[var(--red)] group-hover:text-[var(--red)] transition">
- <i className={`fa-solid ${a.icon}`} />
+ <Icon name={a.icon.replace(/^fa-/, "")} />
  </div>
  <span className="text-[10px] font-semibold text-gray-500 uppercase tracking-wide mt-3 block">{a.label}</span>
  <h3 className="text-lg font-extrabold text-[var(--blue)] mt-1 mb-3 uppercase">{a.name}</h3>
  <span className="text-[13px] font-semibold text-[var(--red)] inline-flex items-center gap-1">
- {t.seePage} <i className="fa-solid fa-arrow-right text-xs" />
+ {t.seePage} <Icon name="arrow-right" className="text-xs" />
  </span>
  </div>
  </Link>
@@ -217,11 +218,11 @@ export default function HomePage({ locale }: { locale: Locale }) {
  </Link>
  <div className="flex justify-center gap-3 text-[11px] text-gray-500 mb-2">
  <span className="flex items-center gap-1">
- <i className="fa-solid fa-gears" />{" "}
+ <Icon name="gears" className="" />{" "}
  {car.transmission === "automatic" ? common.automatic: common.manual}
  </span>
  <span className="flex items-center gap-1">
- <i className="fa-solid fa-users" /> {car.seats} {common.seats}
+ <Icon name="users" className="" /> {car.seats} {common.seats}
  </span>
  </div>
  <div className="text-[15px] font-bold text-[var(--red)] mb-3">
@@ -239,7 +240,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
  onClick={() => openBooking(car.fullName)}
  className="w-full py-2 border border-[var(--red)] text-[var(--red)] rounded-md text-[12px] font-semibold hover:bg-[var(--red)] hover:text-white transition flex items-center justify-center gap-1"
  >
- {t.reserve} <i className="fa-solid fa-arrow-right text-xs" />
+ {t.reserve} <Icon name="arrow-right" className="text-xs" />
  </button>
  </div>
  </div>
@@ -275,7 +276,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
 : "bg-orange-100 text-orange-500"
  }`}
  >
- <i className={`fa-solid ${card.icon}`} />
+ <Icon name={card.icon.replace(/^fa-/, "")} />
  </div>
  <h4 className="text-[14px] font-bold text-[var(--blue)] mb-2">{card.title}</h4>
  <p className="text-[12px] text-gray-500 leading-relaxed">{card.text}</p>
@@ -313,7 +314,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
 : "bg-purple-100 text-purple-600"
  }`}
  >
- <i className={`fa-solid ${f.icon}`} />
+ <Icon name={f.icon.replace(/^fa-/, "")} />
  </div>
  <div>
  <h4 className="text-[13px] font-bold text-[var(--blue)]">{f.title}</h4>
@@ -369,7 +370,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
  className="fixed bottom-6 right-6 z-50 w-14 h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center text-2xl shadow-lg hover:scale-110 transition"
  aria-label="WhatsApp"
  >
- <i className="fa-brands fa-whatsapp" />
+ <Icon name="whatsapp" className="" />
  </a>
 
  {showForm && (
@@ -427,7 +428,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
  type="submit"
  className="w-full py-3 bg-gradient-to-r from-[#25D366] to-[#128C7E] text-white font-bold text-[14px] uppercase rounded-lg flex items-center justify-center gap-2 hover:shadow-lg transition"
  >
- {t.sendWa} <i className="fa-brands fa-whatsapp" />
+ {t.sendWa} <Icon name="whatsapp" className="" />
  </button>
  </form>
  </div>

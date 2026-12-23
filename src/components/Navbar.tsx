@@ -5,6 +5,7 @@ import Link from "next/link";
 import { getDict } from "@/data/i18n-dict";
 import { localizedPath, type Locale, marrakechPath, merzougaPath, errachidiaPath, oneWayPath, faqPath, conditionsPath, contactPath, blogPath } from "@/lib/i18n";
 import LanguageSwitcher from "./LanguageSwitcher";
+import Icon from "@/components/Icon";
 
 export default function Navbar({ locale = "fr" as Locale }: { locale?: Locale }) {
  const [isScrolled, setIsScrolled] = useState(false);
@@ -63,7 +64,7 @@ export default function Navbar({ locale = "fr" as Locale }: { locale?: Locale })
  href="tel:+212768254033"
  className="hidden md:flex items-center gap-2 border-2 border-[var(--red)] text-[var(--red)] rounded-full px-3 py-1.5 text-[12px] font-semibold hover:bg-[var(--red)] hover:text-white transition"
  >
- <i className="fa-solid fa-phone" /> +212 7 68 25 40 33
+ <Icon name="phone" className="" /> +212 7 68 25 40 33
  </a>
  <button className="xl:hidden flex flex-col gap-1.5 p-2" onClick={() => setMobileOpen(!mobileOpen)} aria-label="Menu">
  <span className={`block w-6 h-0.5 bg-[var(--text-dark)] transition ${mobileOpen ? "rotate-45 translate-y-2": ""}`} />

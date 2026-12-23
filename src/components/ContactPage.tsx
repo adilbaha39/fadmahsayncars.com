@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 import { getDict } from "@/data/i18n-dict";
 import {localizedPath, type Locale, marrakechPath, merzougaPath, errachidiaPath, faqPath, conditionsPath } from "@/lib/i18n";
 import Link from "next/link";
+import Icon from "@/components/Icon";
 
 const copy: Record<Locale, { title: string; intro: string; agenciesTitle: string; hours: string }> = {
  fr: {
@@ -123,7 +124,7 @@ export default function ContactPage
  <div className="space-y-6">
  <div className="flex gap-4 items-start p-4 border rounded-xl">
  <div className="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center text-[#25D366] text-xl">
- <i className="fa-brands fa-whatsapp" />
+ <Icon name="whatsapp" className="" />
  </div>
  <div>
  <h2 className="font-bold text-[var(--blue)]">{t.contact.whatsapp}</h2>
@@ -132,7 +133,7 @@ export default function ContactPage
  </div>
  <div className="flex gap-4 items-start p-4 border rounded-xl">
  <div className="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-[var(--blue)] text-xl">
- <i className="fa-solid fa-phone" />
+ <Icon name="phone" className="" />
  </div>
  <div>
  <h2 className="font-bold text-[var(--blue)]">{t.contact.phone}</h2>
@@ -141,7 +142,7 @@ export default function ContactPage
  </div>
  <div className="flex gap-4 items-start p-4 border rounded-xl">
  <div className="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center text-[var(--red)] text-xl">
- <i className="fa-solid fa-envelope" />
+ <Icon name="envelope" className="" />
  </div>
  <div>
  <h2 className="font-bold text-[var(--blue)]">{t.contact.email}</h2>
