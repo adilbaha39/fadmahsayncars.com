@@ -67,6 +67,38 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   }
 
+  // Spanish guide article (informational, targets "alquiler de coches en Marrakech")
+  entries.push({
+    url: `${base}${localizedPath("/guia-alquiler-coche-marrakech", "es")}`,
+    lastModified: now,
+    changeFrequency: "monthly",
+    priority: 0.8,
+  });
+
+  // Arabic guide article (informational)
+  entries.push({
+    url: `${base}${localizedPath("/dalil-kiraa-sayyarat-marrakech", "ar")}`,
+    lastModified: now,
+    changeFrequency: "monthly",
+    priority: 0.8,
+  });
+
+  // English guide article (informational)
+  entries.push({
+    url: `${base}${localizedPath("/car-rental-marrakech-guide", "en")}`,
+    lastModified: now,
+    changeFrequency: "monthly",
+    priority: 0.8,
+  });
+
+  // French guide article (informational)
+  entries.push({
+    url: `${base}${localizedPath("/guide-location-voiture-marrakech", "fr")}`,
+    lastModified: now,
+    changeFrequency: "monthly",
+    priority: 0.8,
+  });
+
   // Vehicles (shared slug)
   for (const locale of locales) {
     for (const c of cars) {

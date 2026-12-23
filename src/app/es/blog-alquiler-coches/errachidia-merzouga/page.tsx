@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import Breadcrumb from "@/components/Breadcrumb";
 import { pageMetadata } from "@/lib/seo";
 
-const PAGE_URL = "https://www.fadmahsayncars.com/es/blog/errachidia-merzouga";
+const PAGE_URL = "https://www.fadmahsayncars.com/es/blog-alquiler-coches/errachidia-merzouga";
 const TITLE = "Alquiler de coche Errachidia–Merzouga: aeropuerto y desierto";
 const DESCRIPTION =
  "Alquile un coche desde el aeropuerto de Errachidia a Merzouga: ruta, solo ida, entrega y consejos con Fadma Hsayn Cars.";
@@ -54,7 +54,7 @@ export default function Page() {
  <div className="max-w-4xl mx-auto">
  <Breadcrumb items={[
  { name: "Inicio", url: "https://www.fadmahsayncars.com/es" },
- { name: "Blog", url: "https://www.fadmahsayncars.com/es/blog" },
+ { name: "Blog", url: "https://www.fadmahsayncars.com/es/blog-alquiler-coches" },
  { name: "Errachidia → Merzouga", url: PAGE_URL },
  ]} />
  <h1 className="text-3xl md:text-4xl font-extrabold mb-4">{TITLE}</h1>

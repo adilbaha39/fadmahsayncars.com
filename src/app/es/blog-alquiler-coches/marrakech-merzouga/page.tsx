@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import Breadcrumb from "@/components/Breadcrumb";
 import { pageMetadata } from "@/lib/seo";
 
-const PAGE_URL = "https://www.fadmahsayncars.com/es/blog/marrakech-merzouga";
+const PAGE_URL = "https://www.fadmahsayncars.com/es/blog-alquiler-coches/marrakech-merzouga";
 const TITLE = "Alquiler de coche Marrakech–Merzouga: guía solo ida";
 const DESCRIPTION =
  "¿Planifica un alquiler solo ida de Marrakech a Merzouga? Ruta, vehículo, condiciones y consejos de reserva con Fadma Hsayn Cars.";
@@ -22,7 +22,7 @@ const faqItems = [
  { q: "¿Puedo alquilar en Marrakech y devolver en Merzouga?", a: "Sí, puede ser un alquiler solo ida. La posibilidad, tarifas y condiciones dependen de fechas, vehículo y contrato — confirme siempre con la agencia." },
  { q: "¿Qué vehículo para un road trip Marrakech–Merzouga?", a: "Utilitario, sedán o SUV según pasajeros, equipaje y carreteras. Los SUV suelen recomendarse para el sur. Pida consejo a la agencia." },
  { q: "¿El solo ida está disponible para todos los coches?", a: "No siempre. Depende de la flota y del calendario. Confirme antes de reservar." },
- { q: "¿Cuánto cuesta la entrega en el aeropuerto de Marrakech?", a: "La entrega en Marrakech Menara cuesta." },
+ { q: "¿Cuánto cuesta la entrega en el aeropuerto de Marrakech?", a: "La entrega en el aeropuerto de Marrakech Menara se confirma por WhatsApp según la fecha y el lugar." },
  { q: "¿Qué enviar por WhatsApp?", a: "Fechas, lugares de recogida y devolución, número de viajeros, tipo de vehículo y hora preferida." },
 ];
 
@@ -54,7 +54,7 @@ export default function Page() {
  <div className="max-w-4xl mx-auto">
  <Breadcrumb items={[
  { name: "Inicio", url: "https://www.fadmahsayncars.com/es" },
- { name: "Blog", url: "https://www.fadmahsayncars.com/es/blog" },
+ { name: "Blog", url: "https://www.fadmahsayncars.com/es/blog-alquiler-coches" },
  { name: "Marrakech → Merzouga", url: PAGE_URL },
  ]} />
  <h1 className="text-3xl md:text-4xl font-extrabold mb-4">{TITLE}</h1>

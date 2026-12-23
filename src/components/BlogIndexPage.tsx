@@ -56,7 +56,43 @@ export default function BlogIndexPage({ locale }: { locale: Locale }) {
  ))}
  </div>
  </section>
- </main>
+ {locale === "es" && (
+        <section className="pb-16 px-4 md:px-10 max-w-4xl mx-auto">
+          <Link href="/es/guia-alquiler-coche-marrakech" className="block rounded-2xl border shadow-sm p-6 hover:shadow-lg transition">
+            <h2 className="text-xl font-bold text-[var(--blue)] mb-2">Alquiler de coches en Marrakech: precios, documentos y consejos</h2>
+            <p className="text-sm text-gray-600 mb-3">Precios desde 300 MAD por día, documentos, fianza, seguro y cómo reservar.</p>
+            <span className="text-[var(--red)] font-semibold text-sm">{t.common.readArticle}</span>
+          </Link>
+        </section>
+      )}
+      {locale === "ar" && (
+        <section className="pb-16 px-4 md:px-10 max-w-4xl mx-auto">
+          <Link href="/ar/dalil-kiraa-sayyarat-marrakech" className="block rounded-2xl border shadow-sm p-6 hover:shadow-lg transition">
+            <h2 className="text-xl font-bold text-[var(--blue)] mb-2">كراء السيارات في مراكش: الأثمنة والوثائق ونصائح</h2>
+            <p className="text-sm text-gray-600 mb-3">الأثمنة من 300 درهم لليوم، الوثائق المطلوبة، الوديعة والتأمين وطريقة الحجز.</p>
+            <span className="text-[var(--red)] font-semibold text-sm">{t.common.readArticle}</span>
+          </Link>
+        </section>
+      )}
+      {locale === "en" && (
+        <section className="pb-16 px-4 md:px-10 max-w-4xl mx-auto">
+          <Link href="/en/car-rental-marrakech-guide" className="block rounded-2xl border shadow-sm p-6 hover:shadow-lg transition">
+            <h2 className="text-xl font-bold text-[var(--blue)] mb-2">Car Rental in Marrakech: Prices, Documents & Tips</h2>
+            <p className="text-sm text-gray-600 mb-3">Prices from 300 MAD per day, required documents, deposit, insurance and how to book.</p>
+            <span className="text-[var(--red)] font-semibold text-sm">{t.common.readArticle}</span>
+          </Link>
+        </section>
+      )}
+      {locale === "fr" && (
+        <section className="pb-16 px-4 md:px-10 max-w-4xl mx-auto">
+          <Link href="/guide-location-voiture-marrakech" className="block rounded-2xl border shadow-sm p-6 hover:shadow-lg transition">
+            <h2 className="text-xl font-bold text-[var(--blue)] mb-2">Location de voiture à Marrakech : prix, documents et conseils</h2>
+            <p className="text-sm text-gray-600 mb-3">Tarifs dès 300 MAD par jour, documents requis, caution, assurance et réservation.</p>
+            <span className="text-[var(--red)] font-semibold text-sm">{t.common.readArticle}</span>
+          </Link>
+        </section>
+      )}
+      </main>
  <Footer locale={locale} />
  </>
  );
