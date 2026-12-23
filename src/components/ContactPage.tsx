@@ -106,6 +106,7 @@ export default function ContactPage
 ({ locale }: { locale: Locale }) {
  const t = getDict(locale);
  const c = copy[locale];
+ const seo = seoCopy[locale];
  const lp = (p: string) => localizedPath(p, locale);
  return (
  <>
