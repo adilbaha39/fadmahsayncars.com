@@ -142,7 +142,7 @@ export default function Page() {
  </ul>
  <p>
  See also our{" "}
- <Link href="/en/conditions" className="text-[var(--red)] font-semibold hover:underline">
+ <Link href="/en/rental-terms" className="text-[var(--red)] font-semibold hover:underline">
  rental conditions
  </Link>
 .
@@ -174,7 +174,7 @@ Vehicle:.`}
  </div>
  <p>
  Use{" "}
- <Link href="/en/contact" className="text-[var(--red)] font-semibold hover:underline">
+ <Link href="/en/contact-car-rental" className="text-[var(--red)] font-semibold hover:underline">
  contact
  </Link>{" "}
  or the WhatsApp button below to send your request.

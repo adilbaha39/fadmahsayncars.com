@@ -91,7 +91,7 @@ export default function Page() {
  <li>horarios de recogida y devolución;</li>
  <li>restricciones del vehículo o del itinerario.</li>
  </ul>
- <p>Consulte las <Link href="/es/conditions" className="text-[var(--red)] font-semibold hover:underline">condiciones de alquiler</Link> y pida confirmación precisa antes de validar.</p>
+ <p>Consulte las <Link href="/es/condiciones-alquiler" className="text-[var(--red)] font-semibold hover:underline">condiciones de alquiler</Link> y pida confirmación precisa antes de validar.</p>
 
  <h2 className="text-xl font-bold text-[var(--blue)] pt-4">¿Qué coche para Marrakech–Merzouga?</h2>
  <h3 className="text-lg font-semibold text-[var(--blue)]">Utilitario o sedán</h3>

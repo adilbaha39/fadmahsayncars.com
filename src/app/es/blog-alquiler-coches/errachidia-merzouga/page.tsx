@@ -91,7 +91,7 @@ export default function Page() {
  <li>posible suplemento solo ida;</li>
  <li>cancelación (gratuita hasta 48h antes).</li>
  </ul>
- <p><Link href="/es/conditions" className="text-[var(--red)] font-semibold hover:underline">Condiciones de alquiler</Link></p>
+ <p><Link href="/es/condiciones-alquiler" className="text-[var(--red)] font-semibold hover:underline">Condiciones de alquiler</Link></p>
 
  <h2 className="text-xl font-bold text-[var(--blue)] pt-4">¿Qué vehículo?</h2>
  <p>Los SUV (Duster, Creta, Tucson…) suelen apreciarse en el sur. Utilitarios y sedanes pueden convenir en itinerarios asfaltados. Para familias, pregunte por 7 plazas si hay disponibilidad.</p>

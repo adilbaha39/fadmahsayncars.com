@@ -95,7 +95,7 @@ export default function Page() {
  </ul>
  <p>
  للاطلاع على القواعد، راجع{" "}
- <Link href="/ar/conditions" className="text-[var(--red)] font-semibold hover:underline">شروط الكراء</Link>
+ <Link href="/ar/shurut-kiraa" className="text-[var(--red)] font-semibold hover:underline">شروط الكراء</Link>
  {" "}واطلب تأكيداً واضحاً قبل الحجز.
  </p>
 

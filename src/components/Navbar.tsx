@@ -49,7 +49,7 @@ export default function Navbar({ locale = "fr" as Locale }: { locale?: Locale })
  <ul className="hidden xl:flex items-center gap-4 list-none text-[12px] font-medium">
  {links.map((l) => (
  <li key={l.href}>
- <Link href={lp(l.href)} className="hover:text-[var(--red)] transition">
+ <Link href={l.href} className="hover:text-[var(--red)] transition">
  {l.label}
  </Link>
  </li>
@@ -82,7 +82,7 @@ export default function Navbar({ locale = "fr" as Locale }: { locale?: Locale })
  {links.map((l) => (
  <Link
  key={l.href}
- href={lp(l.href)}
+ href={l.href}
  onClick={() => setMobileOpen(false)}
  className="py-3 px-4 rounded-lg text-[14px] font-medium hover:bg-gray-100"
  >

@@ -89,7 +89,7 @@ export default function Page() {
  <li>أي مكمل اتجاه واحد؛</li>
  <li>قواعد الإلغاء (مجاني حتى 48 ساعة قبل).</li>
  </ul>
- <p><Link href="/ar/conditions" className="text-[var(--red)] font-semibold hover:underline">شروط الكراء</Link></p>
+ <p><Link href="/ar/shurut-kiraa" className="text-[var(--red)] font-semibold hover:underline">شروط الكراء</Link></p>
 
  <h2 className="text-xl font-bold text-[var(--blue)] pt-4">أي سيارة؟</h2>
  <p>غالباً تُقدَّر سيارات SUV (داستر، كريتا، توسان…) لطرق الجنوب. الحضرية والسيدان قد تناسب مسارات معبّدة. للعائلات اسأل عن 7 مقاعد عند التوفر.</p>
