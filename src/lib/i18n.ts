@@ -80,7 +80,16 @@ export const blogPaths: Record<Locale, string> = {
   es: "/blog-alquiler-coches",
 };
 
+// Informational guide articles (one per locale, linked to each other via hreflang)
+const guidePaths: Record<Locale, string> = {
+  fr: "/guide-location-voiture-marrakech",
+  en: "/car-rental-marrakech-guide",
+  es: "/guia-alquiler-coche-marrakech",
+  ar: "/dalil-kiraa-sayyarat-marrakech",
+};
+
 const localizedPathSets = [
+  guidePaths,
   marrakechPaths,
   merzougaPaths,
   errachidiaPaths,

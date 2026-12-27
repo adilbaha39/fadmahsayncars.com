@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/seo";
 import Icon from "@/components/Icon";
 
 const PAGE_URL = "https://www.fadmahsayncars.com/es/blog-alquiler-coches/errachidia-merzouga";
-const TITLE = "Alquiler de coche Errachidia–Merzouga: aeropuerto y desierto";
+const TITLE = "Alquiler de coche Errachidia–Merzouga";
 const DESCRIPTION =
  "Alquile un coche desde el aeropuerto de Errachidia a Merzouga: ruta, solo ida, entrega y consejos con Fadma Hsayn Cars.";
 

@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/seo";
 import Icon from "@/components/Icon";
 
 const PAGE_URL = "https://www.fadmahsayncars.com/en/blog/errachidia-merzouga";
-const TITLE = "Car rental Errachidia–Merzouga: airport and desert";
+const TITLE = "Car rental Errachidia–Merzouga";
 const DESCRIPTION =
  "Rent a car from Errachidia airport to Merzouga: route, one-way option, delivery and practical tips with Fadma Hsayn Cars.";
 

@@ -6,7 +6,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import Icon from "@/components/Icon";
 
 const PAGE_URL = "https://www.fadmahsayncars.com/blog/marrakech-merzouga";
-const TITLE = "Location voiture Marrakech-Merzouga: aller simple";
+const TITLE = "Location voiture Marrakech-Merzouga";
 const DESCRIPTION =
  "Vous préparez une location voiture Marrakech Merzouga en aller simple ? Découvrez l'itinéraire, les étapes et le véhicule adapté, puis réservez facilement.";
 
@@ -151,7 +151,7 @@ export default function BlogMarrakechMerzouga() {
  ]}
  />
  <h1 className="text-3xl md:text-4xl font-extrabold mb-4">
- Location voiture Marrakech-Merzouga: aller simple
+ Location voiture Marrakech-Merzouga
  </h1>
  <p className="text-lg text-white/90 max-w-2xl">
  Itinéraire, choix du véhicule et location aller simple entre

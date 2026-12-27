@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/seo";
 import Icon from "@/components/Icon";
 
 const PAGE_URL = "https://www.fadmahsayncars.com/ar/blog/marrakech-merzouga";
-const TITLE = "كراء سيارة مراكش–مرزوكة: دليل الاتجاه الواحد";
+const TITLE = "كراء سيارة مراكش–مرزوكة";
 const DESCRIPTION =
  "تخطط لكراء باتجاه واحد من مراكش إلى مرزوكة؟ المسار، اختيار السيارة، الشروط ونصائح الحجز مع Fadma Hsayn Cars.";
 

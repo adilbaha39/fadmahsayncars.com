@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/seo";
 import Icon from "@/components/Icon";
 
 const PAGE_URL = "https://www.fadmahsayncars.com/ar/dalil-kiraa-sayyarat-marrakech";
-const TITLE = "كراء السيارات في مراكش: الأثمنة والوثائق ونصائح";
+const TITLE = "كراء السيارات في مراكش";
 const DESCRIPTION =
   "أثمنة كراء السيارات في مراكش ابتداء من 300 درهم لليوم، الوثائق المطلوبة، الوديعة 20.000 درهم، التأمين والإلغاء مع Fadma Hsayn Cars.";
 

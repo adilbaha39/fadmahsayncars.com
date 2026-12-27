@@ -6,7 +6,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import Icon from "@/components/Icon";
 
 const PAGE_URL = "https://www.fadmahsayncars.com/blog/errachidia-merzouga";
-const TITLE = "Location voiture Errachidia-Merzouga: aéroport et aller simple";
+const TITLE = "Location voiture Errachidia-Merzouga";
 const DESCRIPTION =
  "Vous préparez une location voiture Errachidia Merzouga depuis l'aéroport ? Découvrez le trajet, l'aller simple et le véhicule adapté, puis demandez votre devis.";
 
@@ -151,7 +151,7 @@ export default function BlogErrachidiaMerzouga() {
  ]}
  />
  <h1 className="text-3xl md:text-4xl font-extrabold mb-4">
- Location voiture Errachidia-Merzouga: aéroport et aller simple
+ Location voiture Errachidia-Merzouga
  </h1>
  <p className="text-lg text-white/90 max-w-2xl">
  Trajet depuis l&apos;aéroport d&apos;Errachidia, choix du véhicule

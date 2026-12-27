@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/seo";
 import Icon from "@/components/Icon";
 
 const PAGE_URL = "https://www.fadmahsayncars.com/es/guia-alquiler-coche-marrakech";
-const TITLE = "Alquiler de coches en Marrakech: precios, documentos y consejos";
+const TITLE = "Alquiler de coches en Marrakech";
 const DESCRIPTION =
   "Precios de alquiler de coches en Marrakech desde 300 MAD/día, documentos necesarios, fianza de 20.000 MAD, seguro y consejos antes de reservar con Fadma Hsayn Cars.";
 

@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/seo";
 import Icon from "@/components/Icon";
 
 const PAGE_URL = "https://www.fadmahsayncars.com/guide-location-voiture-marrakech";
-const TITLE = "Location de voiture à Marrakech : prix, documents et conseils";
+const TITLE = "Location de voiture à Marrakech";
 const DESCRIPTION =
   "Location de voiture à Marrakech dès 300 MAD par jour. Documents requis, caution de 20 000 MAD, assurance, annulation et conseils avant de réserver avec Fadma Hsayn Cars.";
 

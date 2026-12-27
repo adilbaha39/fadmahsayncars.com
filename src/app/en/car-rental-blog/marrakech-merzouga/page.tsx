@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/seo";
 import Icon from "@/components/Icon";
 
 const PAGE_URL = "https://www.fadmahsayncars.com/en/blog/marrakech-merzouga";
-const TITLE = "Car rental Marrakech–Merzouga: one-way guide";
+const TITLE = "Car rental Marrakech–Merzouga";
 const DESCRIPTION =
  "Planning a one-way car rental from Marrakech to Merzouga? Route, vehicle choice, conditions and booking tips with Fadma Hsayn Cars.";
 

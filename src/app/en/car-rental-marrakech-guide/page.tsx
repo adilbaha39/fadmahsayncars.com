@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/seo";
 import Icon from "@/components/Icon";
 
 const PAGE_URL = "https://www.fadmahsayncars.com/en/car-rental-marrakech-guide";
-const TITLE = "Car Rental in Marrakech: Prices, Documents & Tips";
+const TITLE = "Car Rental in Marrakech";
 const DESCRIPTION =
   "Car rental in Marrakech from 300 MAD per day. Required documents, 20,000 MAD deposit, insurance, cancellation policy and tips before you book with Fadma Hsayn Cars.";
 

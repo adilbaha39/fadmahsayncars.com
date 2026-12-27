@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/seo";
 import Icon from "@/components/Icon";
 
 const PAGE_URL = "https://www.fadmahsayncars.com/es/blog-alquiler-coches/marrakech-merzouga";
-const TITLE = "Alquiler de coche Marrakech–Merzouga: guía solo ida";
+const TITLE = "Alquiler de coche Marrakech–Merzouga";
 const DESCRIPTION =
  "¿Planifica un alquiler solo ida de Marrakech a Merzouga? Ruta, vehículo, condiciones y consejos de reserva con Fadma Hsayn Cars.";
 

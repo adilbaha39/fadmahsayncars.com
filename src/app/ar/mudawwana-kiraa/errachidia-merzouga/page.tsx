@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/seo";
 import Icon from "@/components/Icon";
 
 const PAGE_URL = "https://www.fadmahsayncars.com/ar/blog/errachidia-merzouga";
-const TITLE = "كراء سيارة الرشيدية–مرزوكة: المطار والصحراء";
+const TITLE = "كراء سيارة الرشيدية–مرزوكة";
 const DESCRIPTION =
  "اكتر سيارة من مطار الرشيدية إلى مرزوكة: المسار، الاتجاه الواحد، ونصائح عملية مع Fadma Hsayn Cars.";
 
